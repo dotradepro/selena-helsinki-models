@@ -21,11 +21,16 @@ Both must be uploaded before the pair flips to **Active** in the UI.
 See [`catalog.json`](catalog.json) for the machine-readable list. Direct
 downloads are published as [GitHub Releases](../../releases).
 
-| Language | Code | Input archive | Output archive | Notes |
-|---|---|---|---|---|
-| Ukrainian | `uk` | [helsinki-uk-en-input.tar.gz](../../releases/download/v1.0.0/helsinki-uk-en-input.tar.gz) | [helsinki-en-uk-output.tar.gz](../../releases/download/v1.0.0/helsinki-en-uk-output.tar.gz) | From `opus-mt-tc-big-zle-en` / `opus-mt-tc-big-en-zle` |
+Each language has its own folder under [`languages/`](languages/) with a
+per-language README, download links and metadata:
 
-More language pairs accepted as community contributions — see
+| Language | Code | Folder | Downloads |
+|---|---|---|---|
+| Ukrainian | `uk` | [`languages/uk/`](languages/uk/) | [v1.0.0](../../releases/tag/v1.0.0) |
+
+New language pairs land as community contributions. Copy
+[`languages/_template/`](languages/_template/), fill in the README, attach
+both archives to a tagged release, open a PR. Details in
 [docs/conversion.md](docs/conversion.md).
 
 ---

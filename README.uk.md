@@ -21,11 +21,16 @@
 Машинно-читаний перелік — у [`catalog.json`](catalog.json). Архіви — у
 [GitHub Releases](../../releases).
 
-| Мова | Код | Input-архів | Output-архів | Джерело |
-|---|---|---|---|---|
-| Українська | `uk` | [helsinki-uk-en-input.tar.gz](../../releases/download/v1.0.0/helsinki-uk-en-input.tar.gz) | [helsinki-en-uk-output.tar.gz](../../releases/download/v1.0.0/helsinki-en-uk-output.tar.gz) | `opus-mt-tc-big-zle-en` / `opus-mt-tc-big-en-zle` |
+Кожна мова має власну теку під [`languages/`](languages/) з README,
+лінками на завантаження та метаданими:
 
-Нові мовні пари приймаємо як внески спільноти — див.
+| Мова | Код | Тека | Downloads |
+|---|---|---|---|
+| Українська | `uk` | [`languages/uk/`](languages/uk/) | [v1.0.0](../../releases/tag/v1.0.0) |
+
+Нові мовні пари — внески спільноти. Скопіюй
+[`languages/_template/`](languages/_template/), заповни README, додай
+обидва архіви до тегованого release, відкрий PR. Деталі у
 [docs/conversion.md](docs/conversion.md).
 
 ---
