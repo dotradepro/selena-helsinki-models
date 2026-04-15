@@ -1,0 +1,14 @@
+# Model archives are distributed via GitHub Releases, NEVER committed to git
+# (files are 200+ MB which exceeds the 100 MB per-file GitHub hard limit).
+*.tar.gz
+*.tgz
+*.bin
+*.onnx
+*.spm
+
+# Python / scratch
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

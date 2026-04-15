@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "description": "Pre-converted ctranslate2 Helsinki-NLP/opus-mt translation models for SelenaCore.",
+  "upstream": "https://github.com/Helsinki-NLP/Opus-MT",
+  "layout": [
+    "model.bin",
+    "config.json",
+    "source.spm",
+    "target.spm",
+    "shared_vocabulary.json"
+  ],
+  "models": [
+    {
+      "lang_code": "uk",
+      "lang_name": "Ukrainian",
+      "input": {
+        "file": "helsinki-uk-en-input.tar.gz",
+        "upstream_model": "Helsinki-NLP/opus-mt-tc-big-zle-en",
+        "size_mb": 211,
+        "release": "v1.0.0"
+      },
+      "output": {
+        "file": "helsinki-en-uk-output.tar.gz",
+        "upstream_model": "Helsinki-NLP/opus-mt-tc-big-en-zle",
+        "size_mb": 211,
+        "release": "v1.0.0"
+      }
+    }
+  ]
+}
