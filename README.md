@@ -81,6 +81,13 @@ tagged release.
 
 ---
 
+## Support
+
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/dotradepro)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/dotradepro)
+
+If this project is useful to you, you can support it and my other open-source projects — sponsorship pays for test hardware, servers and development time. Thank you!
+
 ## License
 
 The converted models inherit their source licence from
